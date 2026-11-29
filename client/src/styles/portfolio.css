@@ -983,6 +983,13 @@ textarea {
   color: var(--muted);
 }
 
+.certificate-links-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 .certificate-linkedin {
   align-self: flex-start;
   margin-top: 28px;

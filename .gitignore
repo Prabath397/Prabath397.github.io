@@ -13,6 +13,8 @@ server/.env
 # Build output
 client/dist/
 dist/
+client/build-check/
+tmp/pdfs/
 
 # Local source documents (the site publishes image previews only)
 .private-documents/

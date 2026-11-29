@@ -1,6 +1,12 @@
 {
   "certifications": [
     {
+      "title": "Decode Labs Virtual Internship - Full Stack Development",
+      "provider": "Decode Labs Virtual Internship Program",
+      "description": "Completed a one-month virtual internship focused on full stack development, with hands-on project work and collaborative tasks.",
+      "recommendationPath": "/documents/Decode Labs Internship/Letter_of_Recommendation.pdf"
+    },
+    {
       "title": "Cloud Computing: Understanding Core Concepts",
       "provider": "Certificate of Completion",
       "description": "Completed learning focused on cloud computing fundamentals, core concepts, and the technology foundations used in modern software and infrastructure.",

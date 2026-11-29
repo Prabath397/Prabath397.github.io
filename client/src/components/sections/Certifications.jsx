@@ -34,27 +34,42 @@ export function Certifications() {
               <span className="certificate-provider">{cert.provider}</span>
               <h3>{cert.title}</h3>
               <p>{cert.description}</p>
-              <div className="certificate-links-group" style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginTop: '24px' }}>
-                <a
-                  className="button button-primary"
-                  href={cert.linkedinPost}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i className="fab fa-linkedin"></i>
-                  View on LinkedIn
-                </a>
-                <a
-                  className="button button-ghost"
-                  style={{ color: 'var(--ink)', borderColor: 'var(--line)' }}
-                  href={cert.documentPath}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i className="fas fa-file-pdf"></i>
-                  Official PDF
-                </a>
-              </div>
+              {(cert.linkedinPost || cert.documentPath || cert.recommendationPath) && (
+                <div className="certificate-links-group">
+                  {cert.linkedinPost && (
+                    <a
+                      className="button button-primary"
+                      href={cert.linkedinPost}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i className="fab fa-linkedin" aria-hidden="true"></i>
+                      View on LinkedIn
+                    </a>
+                  )}
+                  {cert.documentPath && (
+                    <a
+                      className="button button-ghost"
+                      href={cert.documentPath}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i className="fas fa-file-pdf" aria-hidden="true"></i>
+                      Official PDF
+                    </a>
+                  )}
+                  {cert.recommendationPath && (
+                    <a
+                      className="button button-primary"
+                      href={cert.recommendationPath}
+                      download="Decode-Labs-Letter-of-Recommendation.pdf"
+                    >
+                      <i className="fas fa-download" aria-hidden="true"></i>
+                      Download Recommendation Letter
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           </article>
         ))}

@@ -131,6 +131,17 @@ export const pinnedRepos = [
 
 export const experience = [
   {
+    title: 'Full Stack Development Intern',
+    company: 'Decode Labs (Virtual Internship)',
+    period: 'Oct 27 - Nov 27, 2026',
+    current: false,
+    highlights: [
+      'Completed a one-month virtual internship focused on full stack development.',
+      'Worked on real-world project tasks and collaborative activities.',
+      'Applied structured problem-solving and technical skills across internship projects.',
+    ],
+  },
+  {
     title: 'Administrative Supervisor',
     company: 'Citypak by Advantis Head Office, Colombo 02',
     period: 'Feb 2025 - Present',
@@ -199,6 +210,14 @@ export const education = [
 ];
 
 export const certifications = [
+  {
+    title: 'Decode Labs Virtual Internship - Full Stack Development',
+    provider: 'Decode Labs Virtual Internship Program',
+    description:
+      'Completed a one-month virtual internship focused on full stack development, with hands-on project work and collaborative tasks.',
+    imagePath: '/images/decode-labs-internship-certificate.png',
+    recommendationPath: '/documents/Decode Labs Internship/Letter_of_Recommendation.pdf',
+  },
   {
     title: 'Cloud Computing: Understanding Core Concepts',
     provider: 'Certificate of Completion',
