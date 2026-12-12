@@ -12,7 +12,7 @@ export const profile = {
   location: 'Kandana, Sri Lanka',
   status: 'Open to internships and junior software roles',
   summary:
-    'I build clean, usable solutions while growing knowledge across web, mobile, desktop applications, analytics, UI/UX, databases, networking, SDLC, and project management.',
+    'Higher Diploma graduate with Distinction and third-place winner at the Advantis AIDA X AI Hackathon. I build full-stack applications and practical automation tools using Java, Spring Boot, React, MERN, ASP.NET Core, and relational and NoSQL databases.',
   about:
     'I completed the Higher Diploma in Computing and Software Engineering at ICBT Campus, delivered with Cardiff Metropolitan University, with Distinction. This achievement provides a strong foundation for my BSc (Hons) pathway. My focus is on becoming the kind of engineer who can connect knowledge from different modules, understand the problem, structure the solution, and keep improving the implementation after it works.',
   aboutExtra:
@@ -39,6 +39,15 @@ export const strengths = [
 ];
 
 export const featuredProjects = [
+  {
+    name: 'AI-Powered Courier Operations Automation',
+    category: 'Advantis AIDA X Hackathon · December 2026',
+    technologies: ['AI', 'Courier Operations', 'Workflow Automation'],
+    description:
+      'Collaborated on an AI-powered solution that processes courier pickup requests received through email and initiates dispatch workflows within one minute. The project placed 3rd among 44 teams at the Advantis AIDA X AI Hackathon.',
+    github: 'https://github.com/Prabath397/advantis-aida-x-courier-automation',
+    featured: true,
+  },
   {
     name: 'Cinnamon Export Management System',
     category: 'HD Final Project',
@@ -71,6 +80,36 @@ export const featuredProjects = [
     description:
       'Built an SOC system using ASP.NET Core Web API, Entity Framework Core, SQL Server, PHP, and JavaScript for database-driven operations.',
     github: 'https://github.com/Prabath397/Cozy-Comfort-SOC-System-ASP.NET-Core',
+  },
+];
+
+export const keyAchievement = {
+  title: '3rd Place - Advantis AIDA X AI Hackathon',
+  period: 'December 2026',
+  summary:
+    'Placed 3rd among 44 teams after progressing from the Top 15 shortlisted teams to the Top 5 grand finalists.',
+  details:
+    'Collaborated on an AI-powered solution to automate courier pickup request processing and dispatch workflows, and received recognition from the senior leadership of Advantis Group (Hayleys Advantis Limited).',
+};
+
+export const achievements = [
+  {
+    title: 'General Information Technology Examination',
+    description: 'Achieved a pass in the GIT Examination.',
+    period: '2023',
+    icon: 'fas fa-laptop-code',
+  },
+  {
+    title: 'Senior Prefect',
+    description: 'Served as a Senior Prefect.',
+    period: '2017-2018',
+    icon: 'fas fa-user-tie',
+  },
+  {
+    title: 'Mathematics Subject Award',
+    description: 'Recognized at the Annual Awards Day for Mathematics.',
+    period: '2018 and 2019',
+    icon: 'fas fa-award',
   },
 ];
 
@@ -284,10 +323,10 @@ export const contact = {
   cvPath: '/documents/MyNewCV.pdf',
 };
 
-export const sectionIds = ['about', 'work', 'experience', 'education', 'certifications', 'skills', 'contact'];
+export const sectionIds = ['about', 'work', 'achievements', 'experience', 'education', 'certifications', 'skills', 'contact'];
 
 export const heroMetrics = [
-  { label: 'Distinction', description: 'Higher Diploma in Computing and Software Engineering' },
+  { label: '3rd Place', description: 'Advantis AIDA X AI Hackathon · 44 teams' },
   { label: 'Wide skill set', description: 'Development, design, data, systems, and delivery' },
   { label: 'Sri Lanka', description: 'Based in Kandana' },
 ];

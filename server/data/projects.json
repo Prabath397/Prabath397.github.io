@@ -1,6 +1,14 @@
 {
   "featured": [
     {
+      "name": "AI-Powered Courier Operations Automation",
+      "category": "Advantis AIDA X Hackathon - December 2026",
+      "technologies": ["AI", "Courier Operations", "Workflow Automation"],
+      "description": "Collaborated on an AI-powered solution that processes courier pickup requests received through email and initiates dispatch workflows within one minute. Placed 3rd among 44 teams at the Advantis AIDA X AI Hackathon.",
+      "github": "https://github.com/Prabath397/advantis-aida-x-courier-automation",
+      "featured": true
+    },
+    {
       "name": "Cinnamon Export Management System",
       "category": "HD Final Project",
       "technologies": ["PHP", "MySQL", "Bootstrap", "JavaScript"],

@@ -5,7 +5,7 @@ export function Work() {
     <section className="section section-ink" id="work">
       <div className="section-shell section-heading">
         <p className="eyebrow">Selected Work</p>
-        <h2>Full-stack projects shaped by real workflows.</h2>
+        <h2>Software that solves real workflow problems.</h2>
         <p>
           Recent builds from coursework and self-learning, focused on practical business
           systems, role-based workflows, APIs, and database-backed applications.

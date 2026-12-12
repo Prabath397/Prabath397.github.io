@@ -518,6 +518,92 @@ textarea {
     url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=80") center/cover;
 }
 
+.achievement-feature {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.42fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+  margin-top: 44px;
+  padding: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius);
+  background: linear-gradient(125deg, #0a274e, #15466c);
+  color: var(--white);
+  box-shadow: 0 20px 46px rgba(2, 8, 23, 0.2);
+}
+
+.achievement-rank {
+  color: #9ce7ef;
+  font-size: clamp(3.4rem, 8vw, 5.5rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.achievement-rank span {
+  display: block;
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.achievement-feature h3 {
+  margin-top: 12px;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  line-height: 1.15;
+}
+
+.achievement-feature p {
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.achievement-date {
+  color: #9ce7ef;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.achievement-card {
+  padding: 24px;
+}
+
+.achievement-card i {
+  color: var(--blue);
+  font-size: 1.35rem;
+}
+
+.achievement-card h3 {
+  margin-top: 16px;
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+
+.achievement-card p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.achievement-card span {
+  display: block;
+  margin-top: 14px;
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
 .work-meta {
   display: flex;
   flex-wrap: wrap;
@@ -1154,6 +1240,7 @@ textarea {
   }
 
   .focus-grid,
+  .achievement-grid,
   .featured-work,
   .repo-grid,
   .skills-layout,
@@ -1221,6 +1308,7 @@ textarea {
 
   .hero-metrics,
   .focus-grid,
+  .achievement-grid,
   .featured-work,
   .repo-grid,
   .skills-layout,
@@ -1230,6 +1318,12 @@ textarea {
 
   .hero-metrics div {
     padding: 18px;
+  }
+
+  .achievement-feature {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px;
   }
 
   .section {

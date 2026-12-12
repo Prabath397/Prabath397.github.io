@@ -8,6 +8,7 @@ import { ChatWidget } from './components/chat/ChatWidget';
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
 import { Work } from './components/sections/Work';
+import { Achievements } from './components/sections/Achievements';
 import { Experience } from './components/sections/Experience';
 import { Education } from './components/sections/Education';
 import { Certifications } from './components/sections/Certifications';
@@ -25,6 +26,7 @@ function App() {
           <Hero />
           <About />
           <Work />
+          <Achievements />
           <Experience />
           <Education />
           <Certifications />

@@ -32,6 +32,7 @@ export function getPortfolioContext() {
   try {
     const profile = JSON.parse(fs.readFileSync(path.join(dataDir, 'profile.json'), 'utf8'));
     const projects = JSON.parse(fs.readFileSync(path.join(dataDir, 'projects.json'), 'utf8'));
+    const achievements = JSON.parse(fs.readFileSync(path.join(dataDir, 'achievements.json'), 'utf8'));
     const skills = JSON.parse(fs.readFileSync(path.join(dataDir, 'skills.json'), 'utf8'));
     const experience = JSON.parse(fs.readFileSync(path.join(dataDir, 'experience.json'), 'utf8'));
     const education = JSON.parse(fs.readFileSync(path.join(dataDir, 'education.json'), 'utf8'));
@@ -41,6 +42,7 @@ export function getPortfolioContext() {
     const fullKnowledge = {
       profile,
       projects,
+      achievements,
       skills,
       experience,
       education,

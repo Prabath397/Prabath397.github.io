@@ -7,6 +7,7 @@ export function Navigation({ isOpen, onLinkClick }) {
   const navItems = [
     { id: 'about', label: 'About' },
     { id: 'work', label: 'Work' },
+    { id: 'achievements', label: 'Achievements' },
     { id: 'experience', label: 'Experience' },
     { id: 'education', label: 'Education' },
     { id: 'certifications', label: 'Certifications' },
