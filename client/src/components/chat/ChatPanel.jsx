@@ -37,7 +37,7 @@ export function ChatPanel({
             <div className="chat-header-title">
               <h4>Ask My Portfolio</h4>
               <span className="chat-live-badge">
-                <span className="chat-live-dot"></span> Powered by Gemini
+                <span className="chat-live-dot"></span> Powered by OpenRouter
               </span>
             </div>
             <p className="chat-header-sub">Grounded in authentic portfolio data</p>

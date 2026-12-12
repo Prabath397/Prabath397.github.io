@@ -53,7 +53,7 @@ export const featuredProjects = [
     category: 'HD Final Project',
     technologies: ['PHP', 'MySQL', 'Bootstrap', 'JavaScript'],
     description:
-      'Built a web-based export management system for handling cinnamon export operations with structured data, clean UI flows, and practical admin workflows.',
+      'Collaborated on a B2B cinnamon export platform with buyer, supplier, and admin dashboards, online bidding, QR-based batch verification, sample requests, multi-currency payments, document generation, notifications, and shipment tracking.',
     github: 'https://github.com/Prabath397/Cinnamon-Export-Management-System',
     featured: true,
   },
@@ -62,7 +62,7 @@ export const featuredProjects = [
     category: 'Logistics Platform',
     technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'React'],
     description:
-      'Developed a full-stack courier platform with parcel booking, customer address management, tracking, warehouse operations, driver workflows, reports, and dashboards.',
+      'Built a full-stack courier and logistics platform with parcel booking, customer address management, tracking, warehouse operations, driver delivery workflows, reports, and role-based dashboards.',
     github: 'https://github.com/Prabath397/Enterprise-Smart-Courier-System',
   },
   {
@@ -70,7 +70,7 @@ export const featuredProjects = [
     category: 'AI Assistant',
     technologies: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Vite', 'Docker'],
     description:
-      'Created a full-stack AI chat assistant using MongoDB Atlas, Express.js, React, Node.js, and Vite, with a containerized development setup.',
+      'Built a full-stack AI chat assistant with MongoDB Atlas, Express.js, React, Node.js, and Vite, including JWT authentication, role-based access, protected routes, chat history, profiles, and an admin dashboard.',
     github: 'https://github.com/Prabath397/Mern-AI-Support-Chatbot',
   },
   {
@@ -78,7 +78,7 @@ export const featuredProjects = [
     category: 'Supply Chain',
     technologies: ['ASP.NET Core', 'C#', 'SQL Server', 'PHP', 'JavaScript', 'Entity Framework Core'],
     description:
-      'Built an SOC system using ASP.NET Core Web API, Entity Framework Core, SQL Server, PHP, and JavaScript for database-driven operations.',
+      'Built a service-oriented order and inventory platform with REST APIs, role-based dashboards, stock validation, request escalation, notifications, and production lead-time management.',
     github: 'https://github.com/Prabath397/Cozy-Comfort-SOC-System-ASP.NET-Core',
   },
 ];
@@ -115,8 +115,16 @@ export const achievements = [
 
 export const pinnedRepos = [
   {
+    name: 'advantis-aida-x-courier-automation',
+    description:
+      'AI-powered courier pickup and dispatch workflow automation project presented at the Advantis AIDA X Hackathon.',
+    language: 'AI / Automation',
+    color: '#8b5cf6',
+    url: 'https://github.com/Prabath397/advantis-aida-x-courier-automation',
+  },
+  {
     name: 'Cinnamon-Export-Management-System',
-    description: 'Web-based cinnamon export management system with buyer, supplier, and admin modules.',
+    description: 'B2B cinnamon export platform with buyer, supplier, and admin dashboards, bidding, QR batch checks, sample requests, payments, document generation, notifications, and shipment tracking.',
     language: 'PHP',
     color: '#4f5d95',
     stars: 1,
@@ -134,7 +142,7 @@ export const pinnedRepos = [
   {
     name: 'Mern-AI-Support-Chatbot',
     description:
-      'ChatGPT-style MERN AI assistant with JWT auth, MongoDB conversations, file attachments, OCR image reading, admin dashboard, and OpenRouter AI integration.',
+      'MERN AI chat assistant with JWT authentication, role-based protected routes, chat history, profiles, secure password hashing, and an admin dashboard.',
     language: 'JavaScript',
     color: '#f1e05a',
     stars: 1,
@@ -143,7 +151,7 @@ export const pinnedRepos = [
   {
     name: 'Enterprise-Smart-Courier-System',
     description:
-      'Full-stack logistics SaaS with Spring Boot, PostgreSQL, React, Docker, JWT auth, parcel tracking, warehouse workflows, delivery management, and reports.',
+      'Full-stack courier platform with parcel booking and tracking, warehouse and driver workflows, customer address management, reports, and role-based dashboards.',
     language: 'Java',
     color: '#b07219',
     stars: 1,
@@ -152,7 +160,7 @@ export const pinnedRepos = [
   {
     name: 'Cozy-Comfort-SOC-System-ASP.NET-Core',
     description:
-      'Service-oriented blanket ordering and inventory management system built with ASP.NET Core Web API, SQL Server, PHP and JavaScript.',
+      'Service-oriented order and inventory platform with REST APIs, role-based dashboards, stock validation, request escalation, notifications, and production lead-time management.',
     language: 'C#',
     color: '#178600',
     stars: 1,

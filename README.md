@@ -1,6 +1,6 @@
 # Prabath Jayasuriya - AI-Powered Developer Portfolio
 
-A modern, responsive developer portfolio for **Prabath Udayanga Jayasuriya** featuring an integrated **"Ask My Portfolio" AI Assistant** powered by **Google Gemini**.
+A modern, responsive developer portfolio for **Prabath Udayanga Jayasuriya** featuring an integrated **"Ask My Portfolio" AI Assistant** powered by **OpenRouter**.
 
 🌐 **Live Site:** [https://Prabath397.github.io](https://Prabath397.github.io)
 
@@ -8,7 +8,7 @@ A modern, responsive developer portfolio for **Prabath Udayanga Jayasuriya** fea
 
 ## Overview
 
-This repository powers my personal developer portfolio, combining a high-performance **React 19** frontend with an intelligent **Gemini-powered AI assistant** backend. Visitors can explore my background, technical skills, featured full-stack projects, education, and credentials, or interact with the AI assistant to ask questions about my experience.
+This repository powers my personal developer portfolio, combining a high-performance **React 19** frontend with an intelligent **OpenRouter-powered AI assistant** backend. Visitors can explore my background, technical skills, featured full-stack projects, education, achievements, and credentials, or interact with the AI assistant to ask questions about my experience.
 
 The assistant is strictly grounded in verified portfolio data and declines to hallucinate unlisted claims.
 
@@ -16,7 +16,7 @@ The assistant is strictly grounded in verified portfolio data and declines to ha
 
 ## Highlights
 
-- **"Ask My Portfolio" AI Assistant:** Floating chat widget powered by Google Gemini with low-temperature grounding to answer questions about projects, stack, experience, and background.
+- **"Ask My Portfolio" AI Assistant:** Floating chat widget powered by OpenRouter with low-temperature grounding to answer questions about projects, stack, experience, and background.
 - **Responsive Design:** Optimized layout for desktop, tablet, and mobile screens.
 - **Theme Switcher:** Seamless Dark and Light theme toggle with `localStorage` persistence.
 - **Interactive Certificate Previews:** In-browser high-resolution certificate viewing with LinkedIn verification links.
@@ -32,7 +32,7 @@ The assistant is strictly grounded in verified portfolio data and declines to ha
 |---|---|
 | **Frontend** | React 19, Vite 6, Custom Modular CSS, Font Awesome 6, Inter font |
 | **Backend & API** | Node.js, Express 5, Helmet, CORS, Express-Rate-Limit |
-| **AI Integration** | Google Gemini API |
+| **AI Integration** | OpenRouter Chat Completions API |
 | **Grounding Strategy** | Context Injection with strict negative-constraint system prompt |
 | **Hosting** | GitHub Pages (Frontend) & Vercel Serverless (AI Chat API) |
 
@@ -60,7 +60,7 @@ The assistant is strictly grounded in verified portfolio data and declines to ha
 │   │   ├── middleware/     # CORS, Helmet, rate limiting, validation
 │   │   ├── prompts/        # Grounded system prompt instructions
 │   │   ├── routes/         # Express chat & health routes
-│   │   ├── services/       # Google Gemini SDK & Knowledge loader
+│   │   ├── services/       # OpenRouter API & portfolio knowledge loader
 │   │   ├── app.js          # Shared Express app config
 │   │   └── index.js        # Local server entry point
 │   └── package.json
@@ -74,7 +74,7 @@ The assistant is strictly grounded in verified portfolio data and declines to ha
 
 ### 1. Prerequisites
 - **Node.js** 18+ and **npm** 9+
-- A **Google Gemini API Key** (from [Google AI Studio](https://aistudio.google.com/))
+- An **OpenRouter API key** (from [OpenRouter](https://openrouter.ai/))
 
 ### 2. Installation
 Install all dependencies:
@@ -90,13 +90,18 @@ Create your local environment file:
 cp .env.example server/.env
 ```
 
-Open `server/.env` and add your Gemini API key:
+Open `server/.env` and add your OpenRouter API key:
 ```env
-GEMINI_API_KEY=your_actual_gemini_api_key_here
+AI_PROVIDER=openrouter
+AI_BASE_URL=https://openrouter.ai/api/v1
+AI_API_KEY=your_actual_openrouter_api_key_here
+AI_MODEL=openai/gpt-oss-120b
 PORT=3001
 NODE_ENV=development
 ALLOWED_ORIGIN=http://localhost:5173
 ```
+
+For the deployed Vercel API, add the same `AI_PROVIDER`, `AI_BASE_URL`, `AI_API_KEY`, and `AI_MODEL` variables in the Vercel project's Environment Variables settings. Keep `AI_API_KEY` private and out of Git.
 
 ---
 

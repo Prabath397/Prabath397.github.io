@@ -1,5 +1,5 @@
 import { getPortfolioContext } from '../services/knowledge.js';
-import { generateResponse } from '../services/gemini.js';
+import { generateResponse } from '../services/openrouter.js';
 
 export async function chatRoute(req, res) {
   try {
@@ -8,7 +8,7 @@ export async function chatRoute(req, res) {
     // 1. Load structured portfolio context
     const context = getPortfolioContext();
 
-    // 2. Call Gemini API service with message, history, and context
+    // 2. Call OpenRouter with message, history, and portfolio context
     const result = await generateResponse(message, history, context);
 
     // 3. Return grounded response
@@ -19,9 +19,12 @@ export async function chatRoute(req, res) {
       timestamp: new Date().toISOString(),
     });
   } catch (error) {
-    console.error('[Chat Route Error]:', error);
-    res.status(500).json({
-      error: 'Failed to process chat query.',
+    const isConfigurationError = error.message?.includes('not configured');
+    console.error(`[OpenRouter Chat Error] ${error.message}`);
+    res.status(isConfigurationError ? 503 : 502).json({
+      error: isConfigurationError
+        ? 'The portfolio assistant is not configured yet. Add the OpenRouter environment variables to the server deployment.'
+        : 'The portfolio assistant could not get a response from its AI provider. Please try again shortly.',
       details: process.env.NODE_ENV === 'development' ? error.message : undefined,
     });
   }

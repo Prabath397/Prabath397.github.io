@@ -62,9 +62,11 @@ export function Work() {
                   <span className="language-dot" style={{ '--repo-language-color': repo.color }}></span>
                   {repo.language}
                 </span>
-                <span>
-                  <i className="far fa-star"></i> {repo.stars}
-                </span>
+                {Number.isFinite(repo.stars) && (
+                  <span>
+                    <i className="far fa-star" aria-hidden="true"></i> {repo.stars}
+                  </span>
+                )}
               </div>
             </article>
           ))}

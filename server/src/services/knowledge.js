@@ -20,7 +20,7 @@ function resolveDataDir() {
 let cachedContext = null;
 
 /**
- * Loads all 7 portfolio JSON files and formats them into a clean string context for Gemini.
+ * Loads portfolio JSON files and formats them into a clean string context for the AI assistant.
  */
 export function getPortfolioContext() {
   if (cachedContext) {
