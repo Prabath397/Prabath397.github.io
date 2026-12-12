@@ -512,10 +512,29 @@ textarea {
   box-shadow: 0 20px 46px rgba(2, 8, 23, 0.24);
 }
 
-.work-card-large {
-  background:
-    linear-gradient(rgba(6, 26, 52, 0.74), rgba(6, 26, 52, 0.92)),
+.work-card-1 {
+  background: linear-gradient(rgba(6, 26, 52, 0.72), rgba(6, 26, 52, 0.92)),
     url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=80") center/cover;
+}
+
+.work-card-2 {
+  background: linear-gradient(rgba(6, 26, 52, 0.72), rgba(6, 26, 52, 0.92)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1100&q=80") center/cover;
+}
+
+.work-card-3 {
+  background: linear-gradient(rgba(6, 26, 52, 0.72), rgba(6, 26, 52, 0.92)),
+    url("https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1100&q=80") center/cover;
+}
+
+.work-card-4 {
+  background: linear-gradient(rgba(6, 26, 52, 0.72), rgba(6, 26, 52, 0.92)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=80") center/cover;
+}
+
+.work-card-5 {
+  background: linear-gradient(rgba(6, 26, 52, 0.72), rgba(6, 26, 52, 0.92)),
+    url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1100&q=80") center/cover;
 }
 
 .achievement-feature {

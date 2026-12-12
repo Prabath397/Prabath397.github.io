@@ -14,7 +14,10 @@ export function Work() {
 
       <div className="section-shell featured-work">
         {featuredProjects.map((project, idx) => (
-          <article key={idx} className={`work-card ${project.featured ? 'work-card-large' : ''}`}>
+          <article
+            key={idx}
+            className={`work-card work-card-${idx + 1} ${project.featured ? 'work-card-large' : ''}`}
+          >
             <div className="work-meta">
               <span>{project.category}</span>
               <span>{project.technologies.join(' · ')}</span>
