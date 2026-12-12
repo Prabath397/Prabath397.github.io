@@ -334,7 +334,10 @@ export const contact = {
 export const sectionIds = ['about', 'work', 'achievements', 'experience', 'education', 'certifications', 'skills', 'contact'];
 
 export const heroMetrics = [
-  { label: '3rd Place', description: 'Advantis AIDA X AI Hackathon · 44 teams' },
+  {
+    label: 'HD with Distinction',
+    description: 'Computing and Software Engineering · Cardiff Metropolitan University',
+  },
   { label: 'Wide skill set', description: 'Development, design, data, systems, and delivery' },
   { label: 'Sri Lanka', description: 'Based in Kandana' },
 ];
