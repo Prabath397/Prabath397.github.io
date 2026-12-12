@@ -8,6 +8,7 @@ server/node_modules/
 server/.env
 .env.local
 .env.*.local
+.env.*
 *.env
 
 # Build output

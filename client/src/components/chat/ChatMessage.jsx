@@ -1,4 +1,5 @@
 import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 export function ChatMessage({ message }) {
   const isUser = message.role === 'user';
@@ -21,6 +22,7 @@ export function ChatMessage({ message }) {
             <p className="chat-text">{message.content}</p>
           ) : (
             <ReactMarkdown
+              remarkPlugins={[remarkGfm]}
               components={{
                 a: ({ node, ...props }) => (
                   <a {...props} target="_blank" rel="noopener noreferrer" className="chat-link" />
@@ -30,6 +32,13 @@ export function ChatMessage({ message }) {
                 ol: ({ node, ...props }) => <ol className="chat-md-ol" {...props} />,
                 li: ({ node, ...props }) => <li className="chat-md-li" {...props} />,
                 strong: ({ node, ...props }) => <strong className="chat-md-strong" {...props} />,
+                table: ({ node, ...props }) => (
+                  <div className="chat-table-wrap" role="region" aria-label="Response table" tabIndex={0}>
+                    <table className="chat-md-table" {...props} />
+                  </div>
+                ),
+                th: ({ node, ...props }) => <th className="chat-md-th" {...props} />,
+                td: ({ node, ...props }) => <td className="chat-md-td" {...props} />,
               }}
             >
               {message.content}

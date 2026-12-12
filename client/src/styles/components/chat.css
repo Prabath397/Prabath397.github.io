@@ -194,6 +194,7 @@
   align-items: flex-start;
   gap: 10px;
   max-width: 88%;
+  min-width: 0;
 }
 
 .chat-row-user {
@@ -218,6 +219,8 @@
 }
 
 .chat-bubble {
+  min-width: 0;
+  max-width: 100%;
   padding: 12px 14px;
   border-radius: 14px;
   font-size: 0.92rem;
@@ -257,6 +260,7 @@ body.dark-mode .chat-bubble-error {
 }
 
 .chat-text-markdown {
+  min-width: 0;
   font-size: 0.92rem;
   line-height: 1.55;
   word-break: break-word;
@@ -283,6 +287,63 @@ body.dark-mode .chat-bubble-error {
 
 .chat-md-li {
   margin-bottom: 4px;
+}
+
+.chat-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  margin: 12px 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  scrollbar-width: thin;
+}
+
+.chat-md-table {
+  width: 100%;
+  min-width: 320px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.chat-md-th,
+.chat-md-td {
+  min-width: 76px;
+  max-width: 240px;
+  padding: 9px 11px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.chat-md-th {
+  background: var(--surface-strong);
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.chat-md-td {
+  color: var(--ink);
+}
+
+.chat-md-table tr:last-child .chat-md-td {
+  border-bottom: 0;
+}
+
+.chat-md-th:last-child,
+.chat-md-td:last-child {
+  border-right: 0;
+}
+
+.chat-md-table tbody tr:nth-child(even) {
+  background: var(--bg);
 }
 
 .chat-link {
