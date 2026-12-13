@@ -10,11 +10,19 @@ export function Achievements() {
 
       <div className="section-shell">
         <article className="achievement-feature">
-          <div className="achievement-rank" aria-label="Third place">
-            3rd
-            <span>Place · 44 teams</span>
+          <div className="achievement-photo-wrap">
+            <img
+              className="achievement-photo"
+              src="/images/advantis-aida-x-award.jpg"
+              alt="Prabath and his teammates at the Advantis AIDA X awards, where their team placed third"
+              loading="lazy"
+            />
+            <div className="achievement-rank" aria-label="Third place among 44 teams">
+              3rd
+              <span>Place · 44 teams</span>
+            </div>
           </div>
-          <div>
+          <div className="achievement-copy">
             <span className="achievement-date">Key Achievement · {keyAchievement.period}</span>
             <h3>{keyAchievement.title}</h3>
             <p>{keyAchievement.summary}</p>

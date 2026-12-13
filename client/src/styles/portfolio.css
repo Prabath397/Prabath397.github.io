@@ -539,11 +539,11 @@ textarea {
 
 .achievement-feature {
   display: grid;
-  grid-template-columns: minmax(150px, 0.42fr) minmax(0, 1fr);
-  gap: 30px;
-  align-items: center;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 32px;
+  align-items: stretch;
   margin-top: 44px;
-  padding: 34px;
+  padding: 22px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--radius);
   background: linear-gradient(125deg, #0a274e, #15466c);
@@ -551,21 +551,63 @@ textarea {
   box-shadow: 0 20px 46px rgba(2, 8, 23, 0.2);
 }
 
+.achievement-photo-wrap {
+  position: relative;
+  min-height: 320px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: calc(var(--radius) - 6px);
+  background: #081d38;
+}
+
+.achievement-photo-wrap::after {
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, rgba(3, 17, 37, 0.72));
+  content: '';
+  pointer-events: none;
+}
+
+.achievement-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.achievement-copy {
+  align-self: center;
+  padding: 18px 12px 18px 0;
+}
+
 .achievement-rank {
+  position: absolute;
+  z-index: 1;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+  width: fit-content;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  background: rgba(4, 22, 45, 0.76);
   color: #9ce7ef;
-  font-size: clamp(3.4rem, 8vw, 5.5rem);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
   font-weight: 900;
-  line-height: 0.95;
+  line-height: 1;
   letter-spacing: -0.06em;
+  backdrop-filter: blur(10px);
 }
 
 .achievement-rank span {
-  display: block;
-  margin-top: 12px;
+  display: inline-block;
+  margin-left: 10px;
   color: rgba(255, 255, 255, 0.7);
-  font-size: 0.82rem;
+  font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
