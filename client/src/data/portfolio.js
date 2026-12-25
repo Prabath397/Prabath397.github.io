@@ -38,7 +38,7 @@ export const strengths = [
   },
 ];
 
-export const featuredProjects = [
+export const projects = [
   {
     name: 'AI-Powered Courier Operations Automation',
     category: 'Advantis AIDA X Hackathon · December 2026',
@@ -81,6 +81,22 @@ export const featuredProjects = [
       'Built a service-oriented order and inventory platform with REST APIs, role-based dashboards, stock validation, request escalation, notifications, and production lead-time management.',
     github: 'https://github.com/Prabath397/Cozy-Comfort-SOC-System-ASP.NET-Core',
   },
+  {
+    name: 'EcoStay Retreat Android App',
+    category: 'Mobile Application',
+    technologies: ['Java', 'Android', 'SQLite'],
+    description:
+      'Created a resort booking app for eco-room reservations, activities, notifications, and administrator management.',
+    github: 'https://github.com/Prabath397/EcoStay-Retreat-Android-App',
+  },
+  {
+    name: 'Dockerized Student Task Manager',
+    category: 'Containerized Web App',
+    technologies: ['Python', 'Flask', 'MySQL', 'Docker'],
+    description:
+      'Built a student task management application with a MySQL data layer and a Docker Compose development setup.',
+    github: 'https://github.com/Prabath397/Dockerized-Student-Task-Manager',
+  },
 ];
 
 export const keyAchievement = {
@@ -110,69 +126,6 @@ export const achievements = [
     description: 'Recognized at the Annual Awards Day for Mathematics.',
     period: '2018 and 2019',
     icon: 'fas fa-award',
-  },
-];
-
-export const pinnedRepos = [
-  {
-    name: 'advantis-aida-x-courier-automation',
-    description:
-      'AI-powered courier pickup and dispatch workflow automation project presented at the Advantis AIDA X Hackathon.',
-    language: 'AI / Automation',
-    color: '#8b5cf6',
-    url: 'https://github.com/Prabath397/advantis-aida-x-courier-automation',
-  },
-  {
-    name: 'Cinnamon-Export-Management-System',
-    description: 'B2B cinnamon export platform with buyer, supplier, and admin dashboards, bidding, QR batch checks, sample requests, payments, document generation, notifications, and shipment tracking.',
-    language: 'PHP',
-    color: '#4f5d95',
-    stars: 1,
-    url: 'https://github.com/Prabath397/Cinnamon-Export-Management-System',
-  },
-  {
-    name: 'EcoStay-Retreat-Android-App',
-    description:
-      'Android resort booking app built with Java and SQLite for eco-room bookings, activities, notifications, and admin management.',
-    language: 'Java',
-    color: '#b07219',
-    stars: 1,
-    url: 'https://github.com/Prabath397/EcoStay-Retreat-Android-App',
-  },
-  {
-    name: 'Mern-AI-Support-Chatbot',
-    description:
-      'MERN AI chat assistant with JWT authentication, role-based protected routes, chat history, profiles, secure password hashing, and an admin dashboard.',
-    language: 'JavaScript',
-    color: '#f1e05a',
-    stars: 1,
-    url: 'https://github.com/Prabath397/Mern-AI-Support-Chatbot',
-  },
-  {
-    name: 'Enterprise-Smart-Courier-System',
-    description:
-      'Full-stack courier platform with parcel booking and tracking, warehouse and driver workflows, customer address management, reports, and role-based dashboards.',
-    language: 'Java',
-    color: '#b07219',
-    stars: 1,
-    url: 'https://github.com/Prabath397/Enterprise-Smart-Courier-System',
-  },
-  {
-    name: 'Cozy-Comfort-SOC-System-ASP.NET-Core',
-    description:
-      'Service-oriented order and inventory platform with REST APIs, role-based dashboards, stock validation, request escalation, notifications, and production lead-time management.',
-    language: 'C#',
-    color: '#178600',
-    stars: 1,
-    url: 'https://github.com/Prabath397/Cozy-Comfort-SOC-System-ASP.NET-Core',
-  },
-  {
-    name: 'Dockerized-Student-Task-Manager',
-    description: 'Student task management web app built with Flask, MySQL, Docker, and Docker Compose.',
-    language: 'Python',
-    color: '#3572A5',
-    stars: 1,
-    url: 'https://github.com/Prabath397/Dockerized-Student-Task-Manager',
   },
 ];
 
