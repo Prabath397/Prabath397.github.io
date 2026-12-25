@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Navigation } from './Navigation';
-import { ThemeToggle } from '../ui/ThemeToggle';
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -40,7 +39,6 @@ export function Header() {
       <Navigation isOpen={navOpen} onLinkClick={closeNav} />
 
       <div className="header-actions">
-        <ThemeToggle />
         <button
           className="icon-button nav-toggle"
           id="nav-toggle"

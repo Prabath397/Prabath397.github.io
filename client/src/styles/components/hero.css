@@ -116,8 +116,9 @@
 }
 
 .button-secondary {
-  background: var(--white);
-  color: var(--navy);
+  border-color: rgba(157, 210, 255, 0.28);
+  background: #164875;
+  color: var(--white);
 }
 
 .button-ghost {

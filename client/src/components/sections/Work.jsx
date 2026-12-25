@@ -3,10 +3,6 @@ import { projects, contact } from '../../data/portfolio';
 export function Work() {
   return (
     <section className="section section-ink project-showcase" id="work">
-      <div className="project-stars project-stars-far" aria-hidden="true" />
-      <div className="project-stars project-stars-near" aria-hidden="true" />
-      <div className="project-nebula" aria-hidden="true" />
-
       <div className="project-content">
         <div className="section-shell project-heading">
           <div>

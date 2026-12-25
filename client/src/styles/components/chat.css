@@ -243,15 +243,9 @@
 }
 
 .chat-bubble-error {
-  background: #fef2f2;
-  color: #991b1b;
-  border-color: #fecaca;
-}
-
-body.dark-mode .chat-bubble-error {
-  background: #450a0a;
-  color: #fecaca;
-  border-color: #7f1d1d;
+  background: #33243f;
+  color: #ffd2e1;
+  border-color: #865478;
 }
 
 .chat-text {

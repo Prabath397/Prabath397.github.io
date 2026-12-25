@@ -1,4 +1,3 @@
-import { ThemeProvider } from './context/ThemeContext';
 import { SkipLink } from './components/ui/SkipLink';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
@@ -17,28 +16,26 @@ import { Contact } from './components/sections/Contact';
 
 function App() {
   return (
-    <ThemeProvider>
-      <div className="app">
-        <SkipLink />
-        <Header />
-        
-        <main id="main">
-          <Hero />
-          <About />
-          <Work />
-          <Achievements />
-          <Experience />
-          <Education />
-          <Certifications />
-          <Skills />
-          <Contact />
-        </main>
+    <div className="app">
+      <SkipLink />
+      <Header />
 
-        <Footer />
-        <BackToTop />
-        <ChatWidget />
-      </div>
-    </ThemeProvider>
+      <main id="main">
+        <Hero />
+        <About />
+        <Work />
+        <Achievements />
+        <Experience />
+        <Education />
+        <Certifications />
+        <Skills />
+        <Contact />
+      </main>
+
+      <Footer />
+      <BackToTop />
+      <ChatWidget />
+    </div>
   );
 }
 
