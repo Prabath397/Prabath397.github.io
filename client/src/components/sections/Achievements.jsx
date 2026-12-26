@@ -31,7 +31,7 @@ export function Achievements() {
         </article>
 
         <div className="achievement-grid" aria-label="Other achievements">
-          {achievements.map((achievement) => (
+          {achievements.map((achievement, idx) => (
             <article
               className="achievement-card focus-card"
               key={achievement.title}
