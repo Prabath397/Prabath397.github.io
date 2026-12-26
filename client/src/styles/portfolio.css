@@ -46,6 +46,27 @@ body {
   min-height: 100vh;
 }
 
+.cursor-glow {
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(47, 146, 255, 0.2) 0%, rgba(46, 192, 255, 0.1) 30%, transparent 72%);
+  filter: blur(14px);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(-500px, -500px, 0);
+  transition: opacity 220ms ease;
+  will-change: transform;
+}
+
+.cursor-glow.is-active {
+  opacity: 1;
+}
+
 [data-reveal].reveal-pending:not(.is-revealed) {
   opacity: 0;
   transform: translate3d(0, 20px, 0) scale(0.99);
@@ -69,7 +90,7 @@ body {
 body::before,
 body::after {
   position: fixed;
-  inset: 0;
+  inset: -120px 0;
   z-index: 0;
   content: '';
   pointer-events: none;
@@ -77,7 +98,8 @@ body::after {
 }
 
 body::before {
-  opacity: 0.42;
+  inset: -220px 0;
+  opacity: 0.56;
   background-image:
     radial-gradient(1px 1px at 8% 15%, #a9e7ff 99%, transparent),
     radial-gradient(1px 1px at 19% 62%, #d7f5ff 99%, transparent),
@@ -88,11 +110,12 @@ body::before {
     radial-gradient(1px 1px at 82% 25%, #d7f5ff 99%, transparent),
     radial-gradient(1px 1px at 93% 73%, #a9e7ff 99%, transparent);
   background-size: 560px 440px;
-  animation: site-star-drift 78s linear infinite;
+  animation: site-star-drift 64s linear infinite;
 }
 
 body::after {
-  opacity: 0.24;
+  inset: -295px 0;
+  opacity: 0.32;
   background-image:
     radial-gradient(2px 2px at 14% 35%, #8bdcff 98%, transparent),
     radial-gradient(1px 1px at 37% 8%, #e0f7ff 98%, transparent),
@@ -100,12 +123,17 @@ body::after {
     radial-gradient(1px 1px at 76% 41%, #e0f7ff 98%, transparent),
     radial-gradient(1.5px 1.5px at 89% 12%, #9edfff 98%, transparent);
   background-size: 760px 590px;
-  animation: site-star-drift 52s linear infinite reverse, site-star-twinkle 6s ease-in-out infinite alternate;
+  animation: site-star-drift-slow 82s linear infinite, site-star-twinkle 5s ease-in-out infinite alternate;
 }
 
 @keyframes site-star-drift {
-  from { transform: translate3d(0, -8px, 0); }
-  to { transform: translate3d(0, 8px, 0); }
+  from { transform: translate3d(0, -220px, 0); }
+  to { transform: translate3d(0, 220px, 0); }
+}
+
+@keyframes site-star-drift-slow {
+  from { transform: translate3d(0, -295px, 0); }
+  to { transform: translate3d(0, 295px, 0); }
 }
 
 @keyframes site-star-twinkle {
