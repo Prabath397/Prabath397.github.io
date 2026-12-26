@@ -46,7 +46,7 @@ body {
   min-height: 100vh;
 }
 
-html.scroll-reveal-ready [data-reveal]:not(.is-revealed) {
+[data-reveal].reveal-pending:not(.is-revealed) {
   opacity: 0;
   transform: translate3d(0, 20px, 0) scale(0.99);
   transition:

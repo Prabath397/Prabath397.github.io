@@ -16,20 +16,21 @@ export function ScrollReveal() {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.12) {
+            entry.target.classList.remove('reveal-pending');
             entry.target.classList.add('is-revealed');
             observer.unobserve(entry.target);
+          } else {
+            entry.target.classList.add('reveal-pending');
           }
         });
       },
       { threshold: 0.12, rootMargin: '0px 0px -36px 0px' },
     );
 
-    document.documentElement.classList.add('scroll-reveal-ready');
     targets.forEach((target) => observer.observe(target));
     return () => {
       observer.disconnect();
-      document.documentElement.classList.remove('scroll-reveal-ready');
     };
   }, []);
 
