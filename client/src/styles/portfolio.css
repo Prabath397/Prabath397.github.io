@@ -46,25 +46,14 @@ body {
   min-height: 100vh;
 }
 
-.cursor-glow {
-  position: fixed;
-  z-index: -1;
-  top: 0;
-  left: 0;
-  width: 380px;
-  height: 380px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(47, 146, 255, 0.2) 0%, rgba(46, 192, 255, 0.1) 30%, transparent 72%);
-  filter: blur(14px);
-  opacity: 0;
-  pointer-events: none;
-  transform: translate3d(-500px, -500px, 0);
-  transition: opacity 220ms ease;
-  will-change: transform;
-}
-
-.cursor-glow.is-active {
-  opacity: 1;
+@media (hover: hover) and (pointer: fine) {
+  body,
+  a,
+  button,
+  [role='button'],
+  select {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='40' viewBox='0 0 32 40'%3E%3Cpath d='M4 3v28l7-7 6 13 6-3-6-12h9L4 3z' fill='%2362b7ff' stroke='%2304152b' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, auto;
+  }
 }
 
 [data-reveal].reveal-pending:not(.is-revealed) {

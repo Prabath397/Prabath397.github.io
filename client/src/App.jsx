@@ -3,7 +3,6 @@ import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { BackToTop } from './components/ui/BackToTop';
 import { ChatWidget } from './components/chat/ChatWidget';
-import { CursorGlow } from './components/ui/CursorGlow';
 import { ScrollReveal } from './components/ui/ScrollReveal';
 
 import { Hero } from './components/sections/Hero';
@@ -19,7 +18,6 @@ import { Contact } from './components/sections/Contact';
 function App() {
   return (
     <div className="app">
-      <CursorGlow />
       <SkipLink />
       <Header />
 
