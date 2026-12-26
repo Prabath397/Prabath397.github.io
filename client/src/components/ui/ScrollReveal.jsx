@@ -25,8 +25,12 @@ export function ScrollReveal() {
       { threshold: 0.12, rootMargin: '0px 0px -36px 0px' },
     );
 
+    document.documentElement.classList.add('scroll-reveal-ready');
     targets.forEach((target) => observer.observe(target));
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      document.documentElement.classList.remove('scroll-reveal-ready');
+    };
   }, []);
 
   return null;
