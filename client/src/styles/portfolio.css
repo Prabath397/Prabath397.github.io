@@ -300,7 +300,7 @@ textarea {
   margin: 0 auto;
   padding: 132px 0 74px;
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(340px, 0.85fr);
   align-items: center;
   gap: 34px;
 }
@@ -312,7 +312,7 @@ textarea {
 .hero-portrait {
   position: relative;
   min-width: 0;
-  min-height: 500px;
+  min-height: 620px;
   align-self: stretch;
   display: flex;
   justify-content: center;
@@ -337,8 +337,8 @@ textarea {
 .hero-portrait img {
   position: relative;
   z-index: 1;
-  width: 100%;
-  max-height: min(72vh, 680px);
+  width: min(132%, 560px);
+  max-height: min(88vh, 780px);
   object-fit: contain;
   object-position: center bottom;
   filter: drop-shadow(0 24px 38px rgba(0, 8, 25, 0.48)) drop-shadow(0 0 30px rgba(65, 153, 244, 0.18));
@@ -1538,7 +1538,7 @@ textarea {
   }
 
   .hero-inner {
-    grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+    grid-template-columns: minmax(0, 1.1fr) minmax(240px, 0.9fr);
     gap: 18px;
   }
 
@@ -1547,7 +1547,12 @@ textarea {
   }
 
   .hero-portrait {
-    min-height: 440px;
+    min-height: 540px;
+  }
+
+  .hero-portrait img {
+    width: min(135%, 460px);
+    max-height: min(74vh, 620px);
   }
 
   .section h2 {
@@ -1586,8 +1591,8 @@ textarea {
   }
 
   .hero-portrait img {
-    width: min(78%, 360px);
-    max-height: min(75vh, 440px);
+    width: min(100%, 360px);
+    max-height: min(72vh, 560px);
     transform: none;
   }
 
