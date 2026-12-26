@@ -41,6 +41,13 @@ export function Education() {
                         draggable="false"
                         loading="lazy"
                       />
+                      {document.watermark && (
+                        <div className="education-document-watermark" aria-hidden="true">
+                          {Array.from({ length: 12 }, (_, watermarkIndex) => (
+                            <span key={watermarkIndex}>{document.watermark}</span>
+                          ))}
+                        </div>
+                      )}
                     </div>
                     <figcaption>{document.label}</figcaption>
                   </figure>

@@ -1231,6 +1231,7 @@ textarea {
 }
 
 .education-document-frame {
+  position: relative;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: calc(var(--radius) - 4px);
@@ -1243,6 +1244,30 @@ textarea {
   width: 100%;
   height: auto;
   pointer-events: none;
+}
+
+.education-document-watermark {
+  position: absolute;
+  z-index: 1;
+  inset: -12%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: space-around;
+  justify-items: center;
+  overflow: hidden;
+  transform: rotate(-24deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.education-document-watermark span {
+  color: rgba(8, 56, 101, 0.48);
+  font-size: clamp(0.62rem, 1vw, 0.9rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.72);
 }
 
 .education-document figcaption {

@@ -175,10 +175,12 @@ export const education = [
       {
         label: 'Higher Diploma Certificate',
         imagePath: '/images/hd-certificate-page-1.png',
+        watermark: 'PRABATH JAYASURIYA · PORTFOLIO COPY',
       },
       {
         label: 'Higher Diploma Transcript',
         imagePath: '/images/hd-transcript-page-1.png',
+        watermark: 'PRABATH JAYASURIYA · PORTFOLIO COPY',
       },
     ],
   },
