@@ -1,5 +1,13 @@
 import { projects, contact } from '../../data/portfolio';
 
+const projectBackgrounds = [
+  'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=75',
+  'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1100&q=75',
+  'https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1100&q=75',
+  'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=75',
+  'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1100&q=75',
+];
+
 export function Work() {
   return (
     <section className="section section-ink project-showcase" id="work">
@@ -22,7 +30,15 @@ export function Work() {
 
         <div className="section-shell project-grid" aria-label="Projects">
           {projects.map((project, idx) => (
-            <article className={`work-card project-card project-card-${(idx % 5) + 1}`} key={project.github}>
+            <article className="work-card project-card" key={project.github}>
+              <img
+                className="project-card-image"
+                src={projectBackgrounds[idx % projectBackgrounds.length]}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                decoding="async"
+              />
               <div className="project-card-topline">
                 <span>{project.category}</span>
                 <span className="project-number">{String(idx + 1).padStart(2, '0')}</span>
