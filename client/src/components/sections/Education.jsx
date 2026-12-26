@@ -3,7 +3,7 @@ import { education } from '../../data/portfolio';
 export function Education() {
   return (
     <section className="section section-muted" id="education">
-      <div className="section-shell section-heading">
+      <div className="section-shell section-heading" data-reveal>
         <p className="eyebrow">Education</p>
         <h2>Academic path and foundations.</h2>
       </div>
@@ -13,6 +13,8 @@ export function Education() {
           <article
             className={`education-card${item.documents ? ' education-card-featured' : ''}`}
             key={idx}
+            data-reveal
+            style={{ '--reveal-delay': `${idx * 70}ms` }}
           >
             <span className="education-year">{item.period}</span>
             <h3>{item.degree}</h3>

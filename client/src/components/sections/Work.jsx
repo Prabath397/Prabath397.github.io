@@ -12,7 +12,7 @@ export function Work() {
   return (
     <section className="section section-ink project-showcase" id="work">
       <div className="project-content">
-        <div className="section-shell project-heading">
+        <div className="section-shell project-heading" data-reveal>
           <div>
             <p className="eyebrow">Projects &amp; Open Source</p>
             <h2>Built to make everyday workflows work better.</h2>
@@ -30,7 +30,12 @@ export function Work() {
 
         <div className="section-shell project-grid" aria-label="Projects">
           {projects.map((project, idx) => (
-            <article className="work-card project-card" key={project.github}>
+            <article
+              className="work-card project-card"
+              key={project.github}
+              data-reveal
+              style={{ '--reveal-delay': `${(idx % 4) * 65}ms` }}
+            >
               <img
                 className="project-card-image"
                 src={projectBackgrounds[idx % projectBackgrounds.length]}

@@ -25,7 +25,7 @@ export function Contact() {
 
   return (
     <section className="section contact-section" id="contact">
-      <div className="section-shell contact-layout">
+      <div className="section-shell contact-layout" data-reveal>
         <div>
           <p className="eyebrow">Contact</p>
           <h2>Let’s talk about internships, junior roles, or collaborative builds.</h2>

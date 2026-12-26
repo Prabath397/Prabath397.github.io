@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero-overlay"></div>
-      <div className="hero-inner">
+      <div className="hero-inner" data-reveal>
         <div className="hero-kicker">
           <span className="status-dot"></span>
           {profile.status}

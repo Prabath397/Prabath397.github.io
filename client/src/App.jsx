@@ -3,6 +3,7 @@ import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { BackToTop } from './components/ui/BackToTop';
 import { ChatWidget } from './components/chat/ChatWidget';
+import { ScrollReveal } from './components/ui/ScrollReveal';
 
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
@@ -35,6 +36,7 @@ function App() {
       <Footer />
       <BackToTop />
       <ChatWidget />
+      <ScrollReveal />
     </div>
   );
 }

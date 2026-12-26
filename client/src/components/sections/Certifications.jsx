@@ -3,14 +3,14 @@ import { certifications } from '../../data/portfolio';
 export function Certifications() {
   return (
     <section className="section section-light" id="certifications">
-      <div className="section-shell section-heading">
+      <div className="section-shell section-heading" data-reveal>
         <p className="eyebrow">Certifications</p>
         <h2>Additional learning that strengthens my technical foundation.</h2>
       </div>
 
       <div className="section-shell certifications-layout">
         {certifications.map((cert, idx) => (
-          <article className="certification-card" key={idx}>
+          <article className="certification-card" key={idx} data-reveal style={{ '--reveal-delay': `${idx * 75}ms` }}>
             <div className="certificate-preview" aria-label={`${cert.title} certificate preview`}>
               <a
                 href={cert.imagePath}

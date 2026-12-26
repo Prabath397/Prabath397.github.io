@@ -3,13 +3,13 @@ import { achievements, keyAchievement } from '../../data/portfolio';
 export function Achievements() {
   return (
     <section className="section section-ink" id="achievements">
-      <div className="section-shell section-heading">
+      <div className="section-shell section-heading" data-reveal>
         <p className="eyebrow">Achievements</p>
         <h2>Milestones from innovation, teamwork, and learning.</h2>
       </div>
 
       <div className="section-shell">
-        <article className="achievement-feature">
+        <article className="achievement-feature" data-reveal>
           <div className="achievement-photo-wrap">
             <img
               className="achievement-photo"
@@ -32,7 +32,12 @@ export function Achievements() {
 
         <div className="achievement-grid" aria-label="Other achievements">
           {achievements.map((achievement) => (
-            <article className="achievement-card focus-card" key={achievement.title}>
+            <article
+              className="achievement-card focus-card"
+              key={achievement.title}
+              data-reveal
+              style={{ '--reveal-delay': `${idx * 70}ms` }}
+            >
               <i className={achievement.icon} aria-hidden="true" />
               <h3>{achievement.title}</h3>
               <p>{achievement.description}</p>
