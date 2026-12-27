@@ -46,6 +46,8 @@ export const projects = [
     description:
       'Collaborated on an AI-powered solution that processes courier pickup requests received through email and initiates dispatch workflows within one minute. The project placed 3rd among 44 teams at the Advantis AIDA X AI Hackathon.',
     github: 'https://github.com/Prabath397/advantis-aida-x-courier-automation',
+    demo: 'https://projectcourier.vercel.app/',
+    backgroundImage: '/images/aidaproject.png',
     featured: true,
   },
   {
