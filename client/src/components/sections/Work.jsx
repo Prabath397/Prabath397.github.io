@@ -38,7 +38,7 @@ export function Work() {
             >
               <img
                 className="project-card-image"
-                src={projectBackgrounds[idx % projectBackgrounds.length]}
+                src={project.backgroundImage || projectBackgrounds[idx % projectBackgrounds.length]}
                 alt=""
                 aria-hidden="true"
                 loading="lazy"
@@ -55,11 +55,19 @@ export function Work() {
                   <span key={technology}>{technology}</span>
                 ))}
               </div>
-              <a className="project-source-link" href={project.github} target="_blank" rel="noopener noreferrer">
-                <i className="fab fa-github" aria-hidden="true" />
-                View source
-                <i className="fas fa-arrow-up-right-from-square" aria-hidden="true" />
-              </a>
+              <div className="project-links">
+                <a className="project-source-link" href={project.github} target="_blank" rel="noopener noreferrer">
+                  <i className="fab fa-github" aria-hidden="true" />
+                  View source
+                  <i className="fas fa-arrow-up-right-from-square" aria-hidden="true" />
+                </a>
+                {project.demo && (
+                  <a className="project-demo-link" href={project.demo} target="_blank" rel="noopener noreferrer">
+                    <i className="fas fa-arrow-up-right-from-square" aria-hidden="true" />
+                    Live demo
+                  </a>
+                )}
+              </div>
             </article>
           ))}
         </div>

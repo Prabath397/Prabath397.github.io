@@ -72,6 +72,8 @@ export const projects = [
     description:
       'Built a full-stack AI chat assistant with MongoDB Atlas, Express.js, React, Node.js, and Vite, including JWT authentication, role-based access, protected routes, chat history, profiles, and an admin dashboard.',
     github: 'https://github.com/Prabath397/Mern-AI-Support-Chatbot',
+    demo: 'https://nexiaai.vercel.app/',
+    backgroundImage: '/images/nexia-ai-card-background.png',
   },
   {
     name: 'Cozy Comfort SOC System',

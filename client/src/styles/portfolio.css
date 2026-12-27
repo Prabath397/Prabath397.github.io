@@ -722,16 +722,47 @@ textarea {
   font-weight: 700;
 }
 
+.project-links {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
 .project-source-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   width: fit-content;
-  margin-top: auto;
-  padding-top: 22px;
+  margin-top: 0;
   color: #a8e3ff;
   font-weight: 800;
   text-decoration: none;
+}
+
+.project-demo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  border: 1px solid rgba(126, 219, 255, 0.34);
+  border-radius: 999px;
+  padding: 9px 13px;
+  background: rgba(29, 117, 190, 0.22);
+  color: #d7f4ff;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-demo-link:hover {
+  transform: translateY(-2px);
+  border-color: rgba(168, 227, 255, 0.72);
+  background: rgba(29, 140, 216, 0.4);
 }
 
 .project-source-link i:last-child {
