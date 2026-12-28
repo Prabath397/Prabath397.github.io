@@ -250,7 +250,7 @@ export const skills = [
   {
     title: 'Programming Languages',
     icon: 'fas fa-code',
-    items: ['Java', 'JavaScript', 'C#', 'Python', 'PHP', 'C++', 'SQL', 'R'],
+    items: ['Java', 'JavaScript', 'C#', 'Python', 'PHP', 'C++', 'TypeScript', 'SQL', 'R'],
   },
   {
     title: 'Frontend',
@@ -276,6 +276,11 @@ export const skills = [
     title: 'Software Concepts',
     icon: 'fas fa-diagram-project',
     items: ['OOP', 'Data Structures', 'JWT Authentication', 'Role-Based Access Control (RBAC)', 'RESTful API Design', 'SDLC'],
+  },
+  {
+    title: 'Languages',
+    icon: 'fas fa-language',
+    items: ['English', 'Sinhala'],
   },
 ];
 
