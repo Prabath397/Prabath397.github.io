@@ -55,6 +55,13 @@
   animation: mascot-walk-track 8s ease-in-out infinite;
 }
 
+.chat-mascot-character {
+  position: absolute;
+  inset: 0;
+  transform-origin: center;
+  animation: mascot-facing 8s steps(1, end) infinite;
+}
+
 .chat-mascot-dancer {
   position: absolute;
   z-index: 2;
@@ -63,7 +70,7 @@
   width: 64px;
   height: 64px;
   transform-origin: 50% 75%;
-  animation: mascot-dance 7.2s ease-in-out infinite;
+  animation: mascot-dance 8s ease-in-out infinite;
 }
 
 .chat-mascot-star {
@@ -100,14 +107,15 @@
 .chat-mascot-arm-left {
   top: 38px;
   left: 0;
-  transform: rotate(202deg);
+  transform-origin: 18px 4px;
+  animation: mascot-arm-left-cycle 8s ease-in-out infinite;
 }
 
 .chat-mascot-arm-right {
   top: 32px;
   right: 0;
   transform-origin: 2px 4px;
-  animation: mascot-wave 1.25s ease-in-out infinite;
+  animation: mascot-arm-right-cycle 8s ease-in-out infinite;
 }
 
 .chat-mascot-leg {
@@ -148,19 +156,33 @@
   90% { left: calc(100% - 78px); }
 }
 
-@keyframes mascot-dance {
-  0%, 48%, 100% { transform: translateY(0) rotate(0deg); }
-  52% { transform: translateY(-5px) rotate(-9deg); }
-  56% { transform: translateY(1px) rotate(8deg); }
-  60% { transform: translateY(-7px) rotate(-10deg); }
-  64% { transform: translateY(1px) rotate(9deg); }
-  68% { transform: translateY(-3px) rotate(-5deg); }
-  72% { transform: translateY(0) rotate(0deg); }
+@keyframes mascot-facing {
+  0%, 8%, 45%, 48%, 100% { transform: scaleX(-1); }
+  53%, 90%, 94% { transform: scaleX(1); }
 }
 
-@keyframes mascot-wave {
-  0%, 100% { transform: rotate(-40deg); }
-  50% { transform: rotate(-112deg); }
+@keyframes mascot-dance {
+  0%, 45%, 76%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+  48% { transform: translateY(-8px) rotate(-14deg) scale(1.07); }
+  52% { transform: translateY(2px) rotate(16deg) scale(0.98); }
+  57% { transform: translateY(-12px) rotate(-18deg) scale(1.1); }
+  62% { transform: translateY(2px) rotate(16deg) scale(0.98); }
+  68% { transform: translateY(-8px) rotate(-10deg) scale(1.06); }
+  72% { transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+@keyframes mascot-arm-right-cycle {
+  0%, 5%, 96%, 100% { transform: rotate(-112deg); }
+  8%, 12%, 45%, 53%, 90% { transform: rotate(-28deg); }
+  20%, 36%, 60%, 76% { transform: rotate(34deg); }
+  28%, 44%, 68%, 84% { transform: rotate(-32deg); }
+}
+
+@keyframes mascot-arm-left-cycle {
+  0%, 5%, 96%, 100% { transform: rotate(202deg); }
+  8%, 12%, 45%, 53%, 90% { transform: rotate(188deg); }
+  20%, 36%, 60%, 76% { transform: rotate(224deg); }
+  28%, 44%, 68%, 84% { transform: rotate(184deg); }
 }
 
 @keyframes mascot-step-left {
@@ -707,7 +729,9 @@
 @media (prefers-reduced-motion: reduce) {
   .chat-mascot-greeting,
   .chat-mascot-stage,
+  .chat-mascot-character,
   .chat-mascot-dancer,
+  .chat-mascot-arm-left,
   .chat-mascot-arm-right,
   .chat-mascot-leg-left,
   .chat-mascot-leg-right {
