@@ -8,10 +8,10 @@
 
 .chat-mascot {
   position: absolute;
-  right: 14px;
+  right: -8px;
   bottom: calc(100% + 4px);
-  width: 148px;
-  height: 104px;
+  width: calc(100% + 16px);
+  height: 120px;
   pointer-events: none;
   filter: drop-shadow(0 8px 14px rgba(0, 8, 27, 0.3));
 }
@@ -19,7 +19,7 @@
 .chat-mascot-greeting {
   position: absolute;
   z-index: 3;
-  top: 10px;
+  top: 2px;
   left: 0;
   padding: 6px 11px;
   border: 1px solid rgba(166, 226, 255, 0.44);
@@ -48,10 +48,11 @@
 
 .chat-mascot-stage {
   position: absolute;
-  right: 0;
+  left: calc(100% - 78px);
   bottom: 0;
   width: 78px;
   height: 86px;
+  animation: mascot-walk-track 8s ease-in-out infinite;
 }
 
 .chat-mascot-dancer {
@@ -133,12 +134,18 @@
 
 .chat-mascot-leg-left {
   left: 28px;
-  animation: mascot-leg-left 7.2s ease-in-out infinite;
+  animation: mascot-step-left 0.34s ease-in-out infinite alternate;
 }
 
 .chat-mascot-leg-right {
   left: 43px;
-  animation: mascot-leg-right 7.2s ease-in-out infinite;
+  animation: mascot-step-right 0.34s ease-in-out infinite alternate;
+}
+
+@keyframes mascot-walk-track {
+  0%, 8%, 100% { left: calc(100% - 78px); }
+  45%, 53% { left: 0; }
+  90% { left: calc(100% - 78px); }
 }
 
 @keyframes mascot-dance {
@@ -156,16 +163,14 @@
   50% { transform: rotate(-112deg); }
 }
 
-@keyframes mascot-leg-left {
-  0%, 48%, 72%, 100% { transform: rotate(0deg); }
-  56%, 64% { transform: rotate(22deg); }
-  60%, 68% { transform: rotate(-14deg); }
+@keyframes mascot-step-left {
+  from { transform: rotate(-17deg) translateY(0); }
+  to { transform: rotate(18deg) translateY(-2px); }
 }
 
-@keyframes mascot-leg-right {
-  0%, 48%, 72%, 100% { transform: rotate(0deg); }
-  56%, 64% { transform: rotate(-16deg); }
-  60%, 68% { transform: rotate(22deg); }
+@keyframes mascot-step-right {
+  from { transform: rotate(18deg) translateY(-2px); }
+  to { transform: rotate(-17deg) translateY(0); }
 }
 
 @keyframes mascot-bubble-bob {
@@ -691,15 +696,17 @@
   }
 
   .chat-mascot {
-    right: 5px;
+    right: -6px;
     bottom: calc(100% + 2px);
-    transform: scale(0.88);
-    transform-origin: bottom right;
+    width: calc(100% + 12px);
+    transform: scale(0.9);
+    transform-origin: bottom center;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .chat-mascot-greeting,
+  .chat-mascot-stage,
   .chat-mascot-dancer,
   .chat-mascot-arm-right,
   .chat-mascot-leg-left,

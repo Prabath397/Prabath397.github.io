@@ -1525,7 +1525,7 @@ textarea {
 .back-to-top {
   position: fixed;
   right: 24px;
-  bottom: 205px;
+  bottom: 230px;
   z-index: 900;
   display: grid;
   place-items: center;
@@ -1606,7 +1606,7 @@ textarea {
 @media (max-width: 720px) {
   .back-to-top {
     right: 16px;
-    bottom: 180px;
+    bottom: 205px;
   }
 
   .site-header {
