@@ -66,6 +66,7 @@ export const projects = [
     description:
       'Built a full-stack courier and logistics platform with parcel booking, customer address management, tracking, warehouse operations, driver delivery workflows, reports, and role-based dashboards.',
     github: 'https://github.com/Prabath397/Enterprise-Smart-Courier-System',
+    backgroundImage: '/images/Enterprise Smart Courier.png',
   },
   {
     name: 'Nexia AI Chat Assistant',
@@ -84,6 +85,7 @@ export const projects = [
     description:
       'Built a service-oriented order and inventory platform with REST APIs, role-based dashboards, stock validation, request escalation, notifications, and production lead-time management.',
     github: 'https://github.com/Prabath397/Cozy-Comfort-SOC-System-ASP.NET-Core',
+    backgroundImage: '/images/cozy.png',
   },
   {
     name: 'EcoStay Retreat Android App',
@@ -92,6 +94,7 @@ export const projects = [
     description:
       'Created a resort booking app for eco-room reservations, activities, notifications, and administrator management.',
     github: 'https://github.com/Prabath397/EcoStay-Retreat-Android-App',
+    backgroundImage: '/images/ecostay.jpg',
   },
   {
     name: 'Dockerized Student Task Manager',
