@@ -1,7 +1,9 @@
+import { useEffect, useState } from 'react';
 import { useChat } from '../../hooks/useChat';
 import { ChatPanel } from './ChatPanel';
 
 export function ChatWidget() {
+  const [greetingIndex, setGreetingIndex] = useState(0);
   const {
     messages,
     isLoading,
@@ -12,12 +14,22 @@ export function ChatWidget() {
     clearChat,
   } = useChat();
 
+  useEffect(() => {
+    const greetingTimer = window.setInterval(() => {
+      setGreetingIndex((current) => (current + 1) % 2);
+    }, 3000);
+
+    return () => window.clearInterval(greetingTimer);
+  }, []);
+
   return (
     <div className="chat-widget-container">
       {!isOpen && (
         <div className="chat-mascot" aria-hidden="true">
-          <span className="chat-mascot-greeting">Hi there!</span>
           <div className="chat-mascot-stage">
+            <span className="chat-mascot-greeting">
+              {greetingIndex === 0 ? 'Hi there!' : "Let's Chat!"}
+            </span>
             <div className="chat-mascot-character">
               <span className="chat-mascot-arm chat-mascot-arm-left" />
               <span className="chat-mascot-arm chat-mascot-arm-right" />

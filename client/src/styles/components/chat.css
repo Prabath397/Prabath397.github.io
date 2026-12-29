@@ -19,8 +19,8 @@
 .chat-mascot-greeting {
   position: absolute;
   z-index: 3;
-  top: 2px;
-  left: 0;
+  top: -32px;
+  left: 12px;
   padding: 6px 11px;
   border: 1px solid rgba(166, 226, 255, 0.44);
   border-radius: 14px 14px 14px 4px;
@@ -35,20 +35,19 @@
 
 .chat-mascot-greeting::after {
   position: absolute;
-  right: -5px;
-  bottom: 7px;
-  width: 8px;
-  height: 8px;
-  border-top: 1px solid rgba(166, 226, 255, 0.44);
-  border-right: 1px solid rgba(166, 226, 255, 0.44);
-  background: #123b65;
+  bottom: -7px;
+  left: 27px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid #0d3157;
+  border-right: 7px solid transparent;
+  border-left: 7px solid transparent;
   content: '';
-  transform: rotate(45deg);
 }
 
 .chat-mascot-stage {
   position: absolute;
-  left: calc(100% - 78px);
+  left: calc(100% - 92px);
   bottom: 0;
   width: 78px;
   height: 86px;
@@ -151,9 +150,9 @@
 }
 
 @keyframes mascot-walk-track {
-  0%, 8%, 100% { left: calc(100% - 78px); }
-  45%, 53% { left: 0; }
-  90% { left: calc(100% - 78px); }
+  0%, 8%, 100% { left: calc(100% - 92px); }
+  45%, 53% { left: 12px; }
+  90% { left: calc(100% - 92px); }
 }
 
 @keyframes mascot-facing {
