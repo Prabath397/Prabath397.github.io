@@ -19,8 +19,9 @@
 .chat-mascot-greeting {
   position: absolute;
   z-index: 3;
-  top: -32px;
+  top: -38px;
   left: 12px;
+  white-space: nowrap;
   padding: 6px 11px;
   border: 1px solid rgba(166, 226, 255, 0.44);
   border-radius: 14px 14px 14px 4px;
