@@ -103,6 +103,7 @@ export const projects = [
     description:
       'Built a student task management application with a MySQL data layer and a Docker Compose development setup.',
     github: 'https://github.com/Prabath397/Dockerized-Student-Task-Manager',
+    backgroundImage: '/images/docker.png',
   },
 ];
 
