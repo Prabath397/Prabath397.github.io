@@ -6,6 +6,173 @@
   z-index: 1100;
 }
 
+.chat-mascot {
+  position: absolute;
+  right: 14px;
+  bottom: calc(100% + 4px);
+  width: 148px;
+  height: 104px;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 14px rgba(0, 8, 27, 0.3));
+}
+
+.chat-mascot-greeting {
+  position: absolute;
+  z-index: 3;
+  top: 10px;
+  left: 0;
+  padding: 6px 11px;
+  border: 1px solid rgba(166, 226, 255, 0.44);
+  border-radius: 14px 14px 14px 4px;
+  background: linear-gradient(145deg, rgba(19, 60, 101, 0.96), rgba(7, 31, 62, 0.96));
+  color: #e7f8ff;
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.01em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 5px 14px rgba(0, 12, 34, 0.24);
+  animation: mascot-bubble-bob 3.4s ease-in-out infinite;
+}
+
+.chat-mascot-greeting::after {
+  position: absolute;
+  right: -5px;
+  bottom: 7px;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid rgba(166, 226, 255, 0.44);
+  border-right: 1px solid rgba(166, 226, 255, 0.44);
+  background: #123b65;
+  content: '';
+  transform: rotate(45deg);
+}
+
+.chat-mascot-stage {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 78px;
+  height: 86px;
+}
+
+.chat-mascot-dancer {
+  position: absolute;
+  z-index: 2;
+  top: 9px;
+  left: 7px;
+  width: 64px;
+  height: 64px;
+  transform-origin: 50% 75%;
+  animation: mascot-dance 7.2s ease-in-out infinite;
+}
+
+.chat-mascot-star {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 5px 1px rgba(1, 19, 54, 0.56)) drop-shadow(0 0 11px rgba(75, 200, 255, 0.48));
+}
+
+.chat-mascot-arm {
+  position: absolute;
+  z-index: 1;
+  width: 20px;
+  height: 8px;
+  border: 1px solid rgba(221, 249, 255, 0.68);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #9cecff 0%, #36a8f5 54%, #1766c4 100%);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.52), 0 2px 4px rgba(0, 16, 52, 0.46);
+}
+
+.chat-mascot-arm::after {
+  position: absolute;
+  top: -3px;
+  right: -4px;
+  width: 10px;
+  height: 10px;
+  border: 1px solid rgba(225, 250, 255, 0.72);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e9fdff, #64d2ff 58%, #328ae9);
+  content: '';
+}
+
+.chat-mascot-arm-left {
+  top: 38px;
+  left: 0;
+  transform: rotate(202deg);
+}
+
+.chat-mascot-arm-right {
+  top: 32px;
+  right: 0;
+  transform-origin: 2px 4px;
+  animation: mascot-wave 1.25s ease-in-out infinite;
+}
+
+.chat-mascot-leg {
+  position: absolute;
+  z-index: 0;
+  top: 64px;
+  width: 7px;
+  height: 14px;
+  border-radius: 0 0 5px 5px;
+  background: linear-gradient(90deg, #1452a4, #81e4ff 55%, #216ec3);
+  transform-origin: top center;
+}
+
+.chat-mascot-leg::after {
+  position: absolute;
+  right: -4px;
+  bottom: -2px;
+  width: 12px;
+  height: 6px;
+  border-radius: 8px 8px 6px 6px;
+  background: linear-gradient(180deg, #d5f7ff, #48aefa);
+  content: '';
+}
+
+.chat-mascot-leg-left {
+  left: 28px;
+  animation: mascot-leg-left 7.2s ease-in-out infinite;
+}
+
+.chat-mascot-leg-right {
+  left: 43px;
+  animation: mascot-leg-right 7.2s ease-in-out infinite;
+}
+
+@keyframes mascot-dance {
+  0%, 48%, 100% { transform: translateY(0) rotate(0deg); }
+  52% { transform: translateY(-5px) rotate(-9deg); }
+  56% { transform: translateY(1px) rotate(8deg); }
+  60% { transform: translateY(-7px) rotate(-10deg); }
+  64% { transform: translateY(1px) rotate(9deg); }
+  68% { transform: translateY(-3px) rotate(-5deg); }
+  72% { transform: translateY(0) rotate(0deg); }
+}
+
+@keyframes mascot-wave {
+  0%, 100% { transform: rotate(-40deg); }
+  50% { transform: rotate(-112deg); }
+}
+
+@keyframes mascot-leg-left {
+  0%, 48%, 72%, 100% { transform: rotate(0deg); }
+  56%, 64% { transform: rotate(22deg); }
+  60%, 68% { transform: rotate(-14deg); }
+}
+
+@keyframes mascot-leg-right {
+  0%, 48%, 72%, 100% { transform: rotate(0deg); }
+  56%, 64% { transform: rotate(-16deg); }
+  60%, 68% { transform: rotate(22deg); }
+}
+
+@keyframes mascot-bubble-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
 .chat-fab {
   display: inline-flex;
   align-items: center;
@@ -521,5 +688,22 @@
   .chat-widget-container {
     right: 16px;
     bottom: 16px;
+  }
+
+  .chat-mascot {
+    right: 5px;
+    bottom: calc(100% + 2px);
+    transform: scale(0.88);
+    transform-origin: bottom right;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat-mascot-greeting,
+  .chat-mascot-dancer,
+  .chat-mascot-arm-right,
+  .chat-mascot-leg-left,
+  .chat-mascot-leg-right {
+    animation: none;
   }
 }
