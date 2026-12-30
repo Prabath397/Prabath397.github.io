@@ -40,7 +40,7 @@ export const strengths = [
 
 export const projects = [
   {
-    name: 'AI-Powered Courier Operations Automation',
+    name: 'AI Courier Operations Workflow Automation',
     category: 'Advantis AIDA X Hackathon · December 2026',
     technologies: ['AI', 'Courier Operations', 'Workflow Automation'],
     description:
@@ -254,22 +254,22 @@ export const skills = [
   {
     title: 'Programming Languages',
     icon: 'fas fa-code',
-    items: ['Java', 'JavaScript', 'C#', 'Python', 'PHP', 'C++', 'TypeScript', 'SQL', 'R'],
+    items: ['Java', 'JavaScript', 'C#', 'Python', 'PHP', 'C++', 'TypeScript'],
   },
   {
     title: 'Frontend',
     icon: 'fas fa-window-restore',
-    items: ['React', 'Vite', 'HTML', 'CSS', 'Bootstrap'],
+    items: ['React', 'HTML', 'CSS3', 'Bootstrap'],
   },
   {
     title: 'Backend and APIs',
     icon: 'fas fa-server',
-    items: ['Spring Boot', 'Node.js', 'Express.js', 'ASP.NET Core', 'REST APIs'],
+    items: ['Spring Boot', 'Node.js', 'Express.js', 'ASP.NET Core'],
   },
   {
     title: 'Databases and ORM',
     icon: 'fas fa-database',
-    items: ['PostgreSQL', 'MongoDB', 'MySQL', 'SQL Server', 'SQLite', 'JPA/Hibernate', 'Entity Framework Core'],
+    items: ['PostgreSQL', 'MongoDB', 'MySQL', 'SQL Server', 'SQLite', 'SQL'],
   },
   {
     title: 'DevOps and Tools',
