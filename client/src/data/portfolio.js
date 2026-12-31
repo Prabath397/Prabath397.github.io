@@ -296,7 +296,7 @@ export const contact = {
   linkedin: 'https://www.linkedin.com/in/prabath-jayasuriya',
   github: 'https://github.com/Prabath397',
   portfolio: 'https://Prabath397.github.io',
-  cvPath: '/documents/MyNewCV.pdf',
+  cvPath: '/documents/Prabath_Jayasuriya_CV.pdf',
 };
 
 export const sectionIds = ['about', 'work', 'achievements', 'experience', 'education', 'certifications', 'skills', 'contact'];
