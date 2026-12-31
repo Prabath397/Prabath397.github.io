@@ -40,7 +40,7 @@ export const strengths = [
 
 export const projects = [
   {
-    name: 'AI Courier Operations Workflow Automation',
+    name: 'AI-Powered Courier Operations Automation',
     category: 'Advantis AIDA X Hackathon · December 2026',
     technologies: ['AI', 'Courier Operations', 'Workflow Automation'],
     description:
